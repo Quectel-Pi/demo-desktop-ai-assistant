@@ -85,9 +85,12 @@ git clone https://github.com/Quectel-Pi/demo-desktop-ai-assistant.git
 cd demo-desktop-ai-assistant
 ```
 
-2. Run the setup script with root privileges. It creates the Python virtual
+2. Create a Gemini API key at [Google AI Studio](https://aistudio.google.com/api-keys).
+Keep it available for the setup prompt.
+
+3. Run the setup script with root privileges. It creates the Python virtual
 environment, installs `src/requirements.txt`, prompts for the Gemini API key,
-and installs and starts the systemd service:
+and installs and starts the systemd service. Enter the key when prompted:
 
 ```bash
 sudo bash setup_service.sh
